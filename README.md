@@ -1,5 +1,7 @@
 # 海洋生物觀察紀錄管理系統 v2
 
+![海洋生物觀察紀錄管理系統：技術架構與建置指南](docs/architecture.png)
+
 使用 **XAMPP + PHP + MySQL/MariaDB** 製作的簡單資料庫範例，包含帳號登入、權限、海洋生物觀察紀錄 CRUD、地圖、統計圖表與 CSV 匯出。
 
 v2 參考了 GitHub 專案 [pc-kuo/port-db-system](https://github.com/pc-kuo/port-db-system) 的概念：儀表板 KPI、地圖、統計圖表、角色權限與操作紀錄。為了適合課堂展示，本專案只借用概念並簡化實作，沒有搬入該專案的 9 港開放資料同步、排程、18 張資料表或中央氣象署 API 設定，因此不需要申請 API 金鑰。
